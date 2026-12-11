@@ -1,0 +1,7 @@
+Models: Poly Haven (polyhaven.com), CC0 - microscopes, chemistry set, bunsen burner, desk, lamp, laptop, cabinet,
+        rack, pipes, power box, extinguisher, tool chest, barrel, sign, generator, radio, drill press, utility box, toolbox, etc.
+        Kenney Space/Station Kit (kenney.nl), CC0 - doors.
+Character: "Cesium Man" by Cesium, via Khronos glTF-Sample-Models, CC BY 4.0 (creativecommons.org/licenses/by/4.0/).
+           Recoloured as a lab coat; hair and goggles added in code.
+Textures: ambientCG (ambientcg.com), CC0 - including copper, wool, linen and skin textures used on the Tesla coil, blanket and creature.
+Libraries: GLFW, GLAD, GLM, Assimp, stb_image, stb_easy_font.
